@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART LOOK AND HAIR STYLE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #d4af37; --dark-bg: #0a0a0a; --card-bg: #161616; }
+        body { margin: 0; font-family: 'Poppins', sans-serif; background-color: var(--dark-bg); color: white; overflow-x: hidden; }
+        
+        header { 
+            text-align: center; padding: 100px 20px; 
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1512690118275-1aa3c24176e6?w=1200'); 
+            background-size: cover; border-bottom: 3px solid var(--gold);
+        }
+
+        /* Unique Shop Name Font */
+        h1 { 
+            font-family: 'Monoton', cursive; 
+            font-size: clamp(2rem, 8vw, 4rem); 
+            color: var(--gold); 
+            margin: 0; 
+            letter-spacing: 5px;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+        .tagline { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 3px; color: #ccc; }
+
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+
+        /* Animation State */
+        .reveal { opacity: 0; transform: translateY(50px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Multi-Image Gallery */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin: 50px 0; }
+        .style-card { 
+            background: var(--card-bg); border-radius: 15px; overflow: hidden; border: 1px solid #333; 
+            transition: 0.4s; text-align: center;
+        }
+        .style-card:hover { border-color: var(--gold); transform: scale(1.03); box-shadow: 0 0 20px rgba(212, 175, 55, 0.2); }
+        .style-card img { width: 100%; height: 320px; object-fit: cover; }
+        .style-info { padding: 15px; }
+        .style-info h4 { margin: 5px 0; color: var(--gold); font-size: 1.3rem; font-family: 'Bebas Neue', sans-serif; letter-spacing: 1px; }
+
+        /* QR Section */
+        .payment-box { 
+            background: #111; padding: 30px; border-radius: 20px; text-align: center; 
+            border: 2px solid var(--gold); margin: 60px 0;
+        }
+        .qr-code { background: white; padding: 10px; display: inline-block; border-radius: 10px; margin: 15px 0; }
+        .pay-btn { 
+            background: linear-gradient(45deg, #673ab7, #9c27b0); color: white; padding: 15px 35px; 
+            border: none; border-radius: 50px; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block;
+        }
+
+        /* Form */
+        .booking-section { background: var(--card-bg); padding: 40px; border-radius: 20px; border: 1px solid #333; }
+        input, select, button { width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: 1px solid #444; background: #222; color: white; font-size: 16px; box-sizing: border-box; }
+        .book-btn { background: var(--gold); color: black; font-weight: bold; cursor: pointer; border: none; font-size: 1.2rem; }
+
+        footer { text-align: center; padding: 50px 20px; background: #000; color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="reveal">SMART LOOK</h1>
+        <h1 class="reveal" style="font-size: clamp(1.5rem, 6vw, 3rem); margin-top: -10px;">AND HAIR STYLE</h1>
+        <p class="tagline reveal">Main Chowk Gudia | Premium Grooming</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 style="text-align: center; color: var(--gold); margin-top: 50px; font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem;">OUR GALLERY</h2>
+        
+        <div class="gallery-grid">
+            <div class="style-card reveal">
+                <img src="https://images.unsplash.com/photo-1593702295094-ada74bc4a149?w=500" alt="Fade">
+                <div class="style-info"><h4>Skin Fade Special</h4><p>₹150</p></div>
+            </div>
+            <div class="style-card reveal">
+                <img src="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Beard">
+                <div class="style-info"><h4>Royal Beard Shape</h4><p>₹100</p></div>
+            </div>
+            <div class="style-card reveal">
+                <img src="https://images.unsplash.com/photo-1590540179852-2110a54f813a?w=500" alt="Modern">
+                <div class="style-info"><h4>Modern Spiky Look</h4><p>₹180</p></div>
+            </div>
+            <div class="style-card reveal">
+                <img src="https://images.pexels.com/photos/2521978/pexels-photo-2521978.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Classic Cut">
+                <div class="style-info"><h4>Classic Scissor Cut</h4><p>₹150</p></div>
+            </div>
+            <div class="style-card reveal">
+                <img src="https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Face Spa">
+                <div class="style-info"><h4>Beard & Face Spa</h4><p>₹250</p></div>
+            </div>
+            <div class="style-card reveal">
+                <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=500" alt="Full Grooming">
+                <div class="style-info"><h4>Complete Grooming</h4><p>₹350</p></div>
+            </div>
+        </div>
+
+        <div class="payment-box reveal">
+            <h2 style="color: var(--gold); font-family: 'Bebas Neue', sans-serif;">ONLINE PAYMENT</h2>
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=upi://pay?pa=8107223888@ybl&pn=SmartLook&cu=INR" alt="Scanner">
+            </div>
+            <p>UPI ID: <b style="color: var(--gold);">8107223888@ybl</b></p>
+            <a href="upi://pay?pa=8107223888@ybl&pn=SmartLook&cu=INR" class="pay-btn">PAY WITH UPI APP</a>
+        </div>
+
+        <div class="booking-section reveal">
+            <h2 style="text-align: center; color: var(--gold); font-family: 'Bebas Neue', sans-serif; font-size: 2rem;">BOOK YOUR SLOT</h2>
+            <input type="text" id="custName" placeholder="Aapka Naam">
+            <input type="tel" id="custPhone" placeholder="Mobile Number">
+            <select id="custService">
+                <option value="Skin Fade">Skin Fade - ₹150</option>
+                <option value="Beard Shape">Beard Style - ₹100</option>
+                <option value="Combo">Full Grooming - ₹350</option>
+            </select>
+            <input type="datetime-local" id="custTime">
+            <button onclick="sendToWhatsapp()" class="book-btn">SEND TO WHATSAPP</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>📍 Main chowk gudia, near Hanuman Mandir</p>
+        <p>📞 9928404202 | 📧 pandunai202@gmail.com</p>
+        <p>© 2026 SMART LOOK AND HAIR STYLE</p>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation Logic
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        window.onload = reveal; // Load animations on start
+
+        function sendToWhatsapp() {
+            let name = document.getElementById('custName').value;
+            let phone = document.getElementById('custPhone').value;
+            let service = document.getElementById('custService').value;
+            let time = document.getElementById('custTime').value;
+
+            if(!name || !phone || !time) {
+                alert("Bhai, saari details bharo!");
+                return;
+            }
+
+            let message = `*NEW BOOKING*%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Service:* ${service}%0A*Time:* ${time}`;
+            window.open(`https://wa.me/919928404202?text=${message}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
